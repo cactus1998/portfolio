@@ -1,4 +1,5 @@
 import aiotMonitor from "../assets/aiot-monitor.svg";
+import alleyLightCoffee from "../assets/alley-light-coffee.svg";
 import functionLibrary from "../assets/function-library.svg";
 import logo from "../assets/logo.webp";
 import lotteryBattle from "../assets/lottery-battle.svg";
@@ -7,6 +8,14 @@ import stone from "../assets/stone.webp";
 import type { Site } from "../types";
 
 export const sites: Site[] = [
+  {
+    title: "巷光咖啡",
+    description: "虛構台南巷弄咖啡廳 5 頁形象網站：不用框架與打包工具完成 RWD 切版，自製輪播、燈箱與頁籤，最新消息以 AJAX 載入並支援篩選分頁",
+    image: alleyLightCoffee,
+    link: "https://kentfolio.dev/tainan-cafe/",
+    repo: "https://github.com/cactus1998/alley-light-coffee",
+    techStack: ["HTML5", "Sass", "jQuery", "AJAX", "Autoprefixer", "JSON-LD"]
+  },
   {
     title: "AIoT Monitor",
     description: "工廠機台戰情室：模擬機台資料即時串流，提供總覽、機台詳情、歷史查詢、告警中心與趨勢預測，展示版以瀏覽器內模擬資料運作",
